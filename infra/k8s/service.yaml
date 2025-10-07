@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: visionary-aarav-0a02fb2346-srv
+spec:
+  selector:
+    app: visionary-aarav-0a02fb2346
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
